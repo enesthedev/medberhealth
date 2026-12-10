@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="public/media/medber-health.png" alt="MED-BER Health logo" width="160">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/medber-health-dark.png">
+    <img src="public/media/medber-health.png" alt="MED-BER Health logo" width="160">
+  </picture>
 </p>
 
 <h1 align="center">MED-BER Health</h1>
